@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyTrail - Home</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home" onclick="showPage('home')">Tasty<span
+                    style="color: var(--secondary-red)">Trail</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" onclick="showPage('home')">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recipes" onclick="showPage('recipes')">Recipes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#restaurants" onclick="showPage('restaurants')">Restaurants</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" onclick="showPage('about')">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" onclick="showPage('contact')">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page Content -->
+    <div id="home" class="page-content active">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Discover the Art of Food</h1>
+                    <p>Explore delicious recipes, find amazing restaurants, and immerse yourself in food stories from
+                        around the world.</p>
+                    <a href="#recipes" class="btn btn-primary btn-lg" onclick="showPage('recipes')">Explore Recipes</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Recipes Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Recipes</h2>
+                    <p>Try our most popular dishes loved by food enthusiasts</p>
+                </div>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Avocado Toast">
+                            <div class="card-body">
+                                <h5 class="card-title">Avocado Toast with Poached Eggs</h5>
+                                <p class="card-text">A healthy and delicious breakfast option that's both nutritious and
+                                    satisfying.</p>
+                                <a href="#recipes" class="btn btn-primary" onclick="showPage('recipes')">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Pasta">
+                            <div class="card-body">
+                                <h5 class="card-title">Creamy Spagetti Pasta</h5>
+                                <p class="card-text">Indulge in this rich and creamy pasta dish that's perfect for a
+                                    cozy dinner.</p>
+                                <a href="#recipes" class="btn btn-primary" onclick="showPage('recipes')">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Pizza">
+                            <div class="card-body">
+                                <h5 class="card-title">Homemade Pizza</h5>
+                                <p class="card-text">Create the perfect pizza at home with fresh ingredients and our
+                                    step-by-step guide.</p>
+                                <a href="#recipes" class="btn btn-primary" onclick="showPage('recipes')">View Recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Restaurants Section -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Restaurants</h2>
+                    <p>Discover amazing dining experiences near you</p>
+                </div>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title"> Molipa Express</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Yisade  </p>
+                                <p class="card-text">Experience fine dining with a modern twist and seasonal
+                                    ingredients.</p>
+                                <a href="#restaurants" class="btn btn-primary" onclick="showPage('restaurants')">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Imowo </h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Ibadan Garage</p>
+                                <p class="card-text">Authentic Asian cuisine with bold flavors and aromatic spices.</p>
+                                <a href="#restaurants" class="btn btn-primary" onclick="showPage('restaurants')">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title"> Molipa Road</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> De Prime</p>
+                                <p class="card-text">Traditional Italian dishes made with love and the finest
+                                    ingredients.</p>
+                                <a href="#restaurants" class="btn btn-primary" onclick="showPage('restaurants')">View
+                                    Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Recipes Page Content -->
+    <div id="recipes" class="page-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Delicious Recipes</h1>
+                    <p>Explore our collection of mouth-watering recipes for every occasion</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recipes Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <h2>All Recipes</h2>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Search recipes...">
+                            <button class="btn btn-primary" type="button">Search</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Salad">
+                            <div class="card-body">
+                                <h5 class="card-title"> Creamy Salad</h5>
+                                <p class="card-text">A refreshing and healthy salad packed with protein and fresh
+                                    vegetables.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 25 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 4 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Pizza">
+                            <div class="card-body">
+                                <h5 class="card-title"> Chicken Pizza</h5>
+                                <p class="card-text">Tangy BBQ sauce, tender chicken, and melted cheese on a crispy
+                                    crust.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 40 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 6 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Burger">
+                            <div class="card-body">
+                                <h5 class="card-title"> Beef Burger</h5>
+                                <p class="card-text">Juicy beef patty with caramelized onions, cheese, and special
+                                    sauce.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 30 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 4 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Pancakes">
+                            <div class="card-body">
+                                <h5 class="card-title">Fluffy Blueberry Pancakes</h5>
+                                <p class="card-text">Light and fluffy pancakes bursting with fresh blueberries.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 20 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 3 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Pasta">
+                            <div class="card-body">
+                                <h5 class="card-title">Shrimp Pasta</h5>
+                                <p class="card-text">Garlicky shrimp tossed with linguine in a lemon butter sauce.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 25 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 2 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Toast">
+                            <div class="card-body">
+                                <h5 class="card-title">Avocado Toast with Poached Eggs</h5>
+                                <p class="card-text">Creamy avocado on artisan bread topped with perfectly poached eggs.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="far fa-clock"></i> 15 mins</span>
+                                    <span><i class="fas fa-utensils"></i> 2 servings</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Restaurants Page Content -->
+    <div id="restaurants" class="page-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Top Restaurants</h1>
+                    <p>Discover the best dining experiences in your city</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Restaurants Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <h2>Featured Restaurants</h2>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Search restaurants...">
+                            <button class="btn btn-primary" type="button">Search</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Imowo</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Ibadan Garage</p>
+                                <p class="card-text">Experience fine dining with a modern twist and seasonal
+                                    ingredients.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.8 (124 reviews)</span>
+                                    <span class="badge bg-primary">$$$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Molipa Express</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Yisade Junction</p>
+                                <p class="card-text">Authentic Asian cuisine with bold flavors and aromatic spices.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.6 (98 reviews)</span>
+                                    <span class="badge bg-primary">$$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Molipa Road</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> De Prime</p>
+                                <p class="card-text">Traditional Italian dishes made with love and the finest
+                                    ingredients.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.7 (156 reviews)</span>
+                                    <span class="badge bg-primary">$$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Ibadan Road</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Wema</p>
+                                <p class="card-text">Fresh seafood and ocean views in an elegant waterfront setting.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.9 (203 reviews)</span>
+                                    <span class="badge bg-primary">$$$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Lagos Garage</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i>Ayegbami Junction</p>
+                                <p class="card-text">Vegetarian and vegan delights in a cozy, eco-friendly atmosphere.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.5 (87 reviews)</span>
+                                    <span class="badge bg-primary">$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top" alt="Restaurant">
+                            <div class="card-body">
+                                <h5 class="card-title">Abeokuta Road</h5>
+                                <p class="card-text"><i class="fas fa-map-marker-alt"></i> Italapo</p>
+                                <p class="card-text">Gourmet burgers, crispy fries, and hand-spun milkshakes.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span><i class="fas fa-star text-warning"></i> 4.3 (142 reviews)</span>
+                                    <span class="badge bg-primary">$</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page Content -->
+    <div id="about" class="page-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>About TastyTrail</h1>
+                    <p>Our story, mission, and the team behind your food discovery journey</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="about-content">
+                            <h2 class="mb-4">Our Story</h2>
+                            <p>TastyTrail was born from a simple idea: food brings people together. Founded in 2018 by a
+                                group of passionate food enthusiasts, we set out to create a platform that would help
+                                people discover amazing food experiences, whether at home or in restaurants.</p>
+
+                            <p>What started as a small blog sharing recipes has grown into a comprehensive food
+                                discovery platform with thousands of recipes, restaurant recommendations, and food
+                                stories from around the world.</p>
+
+                            <h3 class="mt-5 mb-3">Our Mission</h3>
+                            <p>We believe that everyone deserves to experience the joy of good food. Our mission is to
+                                inspire and empower people to explore, create, and share delicious food experiences.</p>
+
+                            <h3 class="mt-5 mb-3">Our Values</h3>
+                            <div class="row mt-4">
+                                <div class="col-md-6 mb-4">
+                                    <h5><i class="fas fa-heart text-primary me-2"></i> Passion for Food</h5>
+                                    <p>We're driven by our love for all things culinary and our desire to share that
+                                        passion with our community.</p>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <h5><i class="fas fa-users text-primary me-2"></i> Community Focus</h5>
+                                    <p>We believe food is best when shared, and we're committed to building a vibrant
+                                        food-loving community.</p>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <h5><i class="fas fa-lightbulb text-primary me-2"></i> Innovation</h5>
+                                    <p>We're constantly exploring new ways to enhance the food discovery experience for
+                                        our users.</p>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <h5><i class="fas fa-globe text-primary me-2"></i> Diversity</h5>
+                                    <p>We celebrate culinary diversity and strive to represent cuisines from all
+                                        cultures and backgrounds.</p>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </div>
+    </section>
+    </div>
+
+    <!-- Contact Page Content -->
+    <div id="contact" class="page-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Contact Us</h1>
+                    <p>We'd love to hear from you! Get in touch with any questions or feedback</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="contact-form">
+                            <h2 class="mb-4">Send us a Message</h2>
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="firstName" class="form-label">First Name</label>
+                                            <input type="text" class="form-control" id="firstName" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label for="lastName" class="form-label">Last Name</label>
+                                            <input type="text" class="form-control" id="lastName" required>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </form>
+                        </div>
+
+                        <div class="row mt-5">
+                            <div class="col-md-4 text-center mb-4">
+                                <div class="p-4 bg-white rounded shadow-sm">
+                                    <i class="fas fa-map-marker-alt fa-2x text-primary mb-3"></i>
+                                    <h5>Address</h5>
+                                    <p>Ijebu-Ode<br>Ogun State</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center mb-4">
+                                <div class="p-4 bg-white rounded shadow-sm">
+                                    <i class="fas fa-phone fa-2x text-primary mb-3"></i>
+                                    <h5>Phone</h5>
+                                    <p>+2349129190135<br>+2349014824666</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center mb-4">
+                                <div class="p-4 bg-white rounded shadow-sm">
+                                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                                    <h5>Email</h5>
+                                    <p>info@TastyTrail.com<br>support@TastyTrail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-logo">TastyTrail</div>
+                    <p>Discover the art of food through recipes, restaurant guides, and culinary stories from around the
+                        world.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="#home" onclick="showPage('home')">Home</a></li>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Recipes</a></li>
+                            <li><a href="#restaurants" onclick="showPage('restaurants')">Restaurants</a></li>
+                            <li><a href="#about" onclick="showPage('about')">About</a></li>
+                            <li><a href="#contact" onclick="showPage('contact')">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-links">
+                        <h5>Categories</h5>
+                        <ul>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Breakfast</a></li>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Lunch</a></li>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Dinner</a></li>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Desserts</a></li>
+                            <li><a href="#recipes" onclick="showPage('recipes')">Vegetarian</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-links">
+                        <h5>Contact Info</h5>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> Ijebu-ode, Ogun State</li>
+                            <li><i class="fas fa-phone"></i> +2349129190135</li>
+                            <li><i class="fas fa-envelope"></i> mubarakayoola02@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 TastyTrail. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+    <script>
+        // Page navigation function
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-content').forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+
+            // Update active nav link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // Set the clicked link as active
+            event.target.classList.add('active');
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>
